@@ -5,7 +5,7 @@ import javafx.scene.control.Label;
 import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
 
-
+import java.io.File;
 
 
 public class PremiereApplication extends Application {
@@ -23,6 +23,9 @@ public class PremiereApplication extends Application {
         Label labelHelloBis = new Label("Hello JavaFX");
         root.getChildren().add(labelHelloBis);
 
+        // implémentation du CSS
+        File css = new File("css"+File.separator+"premiersStyles.css");
+        scene.getStylesheets().add(css.toURI().toString());
         stage.show();
     }
 
